@@ -10,7 +10,7 @@ Unity 클라이언트 프로그래머 **박인환**입니다.
 
 | 프로젝트 | 내용 | 기간 | 상태 |
 | --- | --- | --- | --- |
-| [잿불 용병단]({{ '/projects/ember/' | relative_url }}) | 긁는 복권 로그라이크 · Unity 6 · PC Steam · 1인 개발 | 2026.08 ~ | 개발 중 |
+| [잿불 용병단]({{ '/projects/ember/' | relative_url }}) | 영지 방어 · 즉석 복권 · Unity 6 · PC Steam · 1인 개발 | 2026.08 ~ | 개발 중 |
 
 프로젝트 목록은 [프로젝트]({{ '/projects/' | relative_url }}) 탭에 모읍니다.
 
@@ -25,6 +25,7 @@ Unity 클라이언트 프로그래머 **박인환**입니다.
 | 비동기 · 리소스 | UniTask · Addressables |
 | 다국어 | Unity Localization (5개 언어) |
 | 검증 | Unity Test Runner(EditMode) · 규칙 시뮬레이션 · ML-Agents |
+| AI 협업 | Claude Code · MCP for Unity · 역할별 에이전트 |
 
 ## 일하는 방식
 
