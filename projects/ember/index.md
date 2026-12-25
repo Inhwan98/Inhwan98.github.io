@@ -47,18 +47,18 @@ description: "혼자 만드는 PC 영지 방어 게임 「잿불 용병단(가�
 
 ## 지금 화면
 
-Unity 에디터 Game View 1920×1080에서 캡처했습니다. 실행 파일 빌드는 아직 하지 않았습니다.
+2026-12-26에 Unity 에디터 Game View 1920×1080에서 캡처했습니다. 새 게임을 자동 입력으로 진행한 화면이고, 사람이 플레이한 것은 아닙니다. 실행 파일 빌드는 아직 하지 않았습니다.
 
-![대기실](/assets/img/lobby-hall.png){: .shadow }
-_대기실 — 오늘의 일과 남은 복권, 내 용병_
+![대기실](/assets/img/ember-now-hall.png){: .shadow }
+_대기실 — 이틀째 아침. 탁자의 복권을 긁고, 문으로 출정한다. 오른쪽에 아린과 첫날 복권에서 모은 동료 셋이 있다_
 
-![오늘의 복권](/assets/img/lobby-scratch.png){: .shadow }
-_오늘의 복권 — 다섯 장을 긁어 금화를 번다_
+![오늘의 복권](/assets/img/ember-now-scratch.png){: .shadow }
+_오늘의 복권 — 다섯 장을 긁어 동료와 금화를 얻는다. 첫 장에서 궁수 리오가 왔다_
 
-![공성전](/assets/img/lobby-sortie-siege.png){: .shadow }
+![공성전](/assets/img/ember-now-siege.png){: .shadow }
 _공성전 — 옥상에 용병을 세우고, 자동 전투 중 스킬과 도구를 쓴다_
 
-![공성 결과](/assets/img/lobby-sortie-result.png){: .shadow }
+![공성 결과](/assets/img/ember-now-result.png){: .shadow }
 _막으면 보수를 받고 대기실로 돌아가 다음 날이 된다_
 
 ## 이전 버전 화면 (모바일)
